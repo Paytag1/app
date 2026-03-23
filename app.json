@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "PayTag",
+    "slug": "paytag",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.paytag.app",
+      "infoPlist": {
+        "NFCReaderUsageDescription": "PayTag uses NFC to send and receive payment requests on Hedera.",
+        "NSCameraUsageDescription": "PayTag uses the camera to scan QR codes for payments."
+      }
+    },
+    "android": {
+      "package": "com.paytag.app",
+      "permissions": ["CAMERA", "NFC", "VIBRATE", "RECEIVE_BOOT_COMPLETED"],
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-camera",
+      "expo-local-authentication",
+      "expo-secure-store",
+      "expo-notifications",
+      ["react-native-nfc-manager", { "nfcPermission": "Allow PayTag to use NFC for Hedera payments" }]
+    ]
+  }
+}

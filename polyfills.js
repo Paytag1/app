@@ -1,0 +1,6 @@
+import 'react-native-get-random-values';
+import { Buffer } from 'buffer';
+
+global.Buffer = Buffer;
+global.process = require('process');
+global.process.env = global.process.env || {};
